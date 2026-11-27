@@ -35,6 +35,8 @@ h1 span{color:var(--accent)}
 .hero-image img{width:100%;display:block;border-radius:13px}
 section{padding:105px 0}
 .intro{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px}
+.intro:has(>p.copy){align-items:center}
+.intro>p.copy{margin:0}
 h2{font-size:clamp(36px,5vw,62px);line-height:.98;letter-spacing:-.045em;margin:12px 0}
 .copy{font-size:19px;line-height:1.7;color:var(--muted);max-width:680px}
 .goal{margin-top:55px;padding:40px;border:1px solid var(--line);background:white;border-radius:24px}
